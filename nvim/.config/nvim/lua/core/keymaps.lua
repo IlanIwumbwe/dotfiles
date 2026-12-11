@@ -58,3 +58,8 @@ local function toggle_term()
 end
 
 vim.keymap.set({ 'n', 't' }, '<C-\\>', toggle_term, { desc = 'Toggle terminal' })
+
+vim.keymap.set("n", "<leader>td", function()
+  vim.diagnostic.enable(not vim.diagnostic.is_enabled())
+end, { desc = "Toggle diagnostics" })
+
